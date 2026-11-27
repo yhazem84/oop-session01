@@ -1,0 +1,16 @@
+D:\C# Projects\Route-academy\C# OOP\OOP-01\bin\Debug\net10.0\OOP-01.exe
+D:\C# Projects\Route-academy\C# OOP\OOP-01\bin\Debug\net10.0\OOP-01.deps.json
+D:\C# Projects\Route-academy\C# OOP\OOP-01\bin\Debug\net10.0\OOP-01.runtimeconfig.json
+D:\C# Projects\Route-academy\C# OOP\OOP-01\bin\Debug\net10.0\OOP-01.dll
+D:\C# Projects\Route-academy\C# OOP\OOP-01\bin\Debug\net10.0\OOP-01.pdb
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.AssemblyInfoInputs.cache
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.AssemblyInfo.cs
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.csproj.CoreCompileInputs.cache
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.sourcelink.json
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.dll
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\refint\OOP-01.dll
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.pdb
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.genruntimeconfig.cache
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\ref\OOP-01.dll
+D:\C# Projects\Route-academy\C# OOP\OOP-01\obj\Debug\net10.0\OOP-01.csproj.Up2Date
